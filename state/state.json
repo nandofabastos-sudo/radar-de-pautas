@@ -648,8 +648,6 @@
       "yt:video:uX_QPqwwxtI"
     ],
     "remo100_rss": [
-      "https://www.remo100porcento.com/?p=118921",
-      "https://www.remo100porcento.com/?p=118930",
       "https://www.remo100porcento.com/?p=118932",
       "https://www.remo100porcento.com/?p=118925",
       "https://www.remo100porcento.com/?p=118939",
@@ -947,7 +945,9 @@
       "https://www.remo100porcento.com/?p=120296",
       "https://www.remo100porcento.com/?p=120268",
       "https://www.remo100porcento.com/?p=120299",
-      "https://www.remo100porcento.com/?p=120302"
+      "https://www.remo100porcento.com/?p=120302",
+      "https://www.remo100porcento.com/?p=120292",
+      "https://www.remo100porcento.com/?p=120304"
     ],
     "clubedoremo_site": [
       "https://clubedoremo.com.br/ler-noticia.php?id=4111",
@@ -4444,7 +4444,8 @@
       "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-encerra-2026-com-jogadores-que-tiveram-poucas-oportunidades-ao-longo-da-temporada-951517",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/ex-jogador-do-crb-e-preso-por-suspeita-de-integrar-organizacao-criminosa-951813",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/asa-negocia-a-contratacao-de-zagueiro-campeao-alagoano-pelo-crb-951814",
-      "https://www.gazetaweb.com/noticias/esportes/alagoano/italo-rodrigues-se-despede-do-sport-e-tem-passe-livre-para-acertar-com-o-crb-952119"
+      "https://www.gazetaweb.com/noticias/esportes/alagoano/italo-rodrigues-se-despede-do-sport-e-tem-passe-livre-para-acertar-com-o-crb-952119",
+      "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-negocia-a-contratacao-do-meia-dudu-miraima-ex-csa-e-sao-bernardo-952330"
     ],
     "frances_news_crb": [
       "https://francesnews.com.br/post/2026/08/26/34314-crb-instala-fachada-de-maior-campeao-de-alagoas-apos-reconhecimento-da-cbf",
@@ -4541,7 +4542,8 @@
       "https://francesnews.com.br/post/2026/11/16/46231-lucas-lovat-se-despede-do-crb-apos-temporada-e-agradece-a-torcida-regatiana",
       "https://francesnews.com.br/post/2026/11/19/46684-crb-apresenta-proposta-e-negocia-compra-em-definitivo-do-meio-campista-crystopher",
       "https://francesnews.com.br/post/2026/11/22/46908-na-mira-do-santa-cruz-goleiro-matheus-albino-se-despede-do-crb-em-carta-emocionada",
-      "https://francesnews.com.br/post/2026/11/26/47479-ex-crb-hayner-e-preso-por-suspeita-de-obstrucao-de-investigacao"
+      "https://francesnews.com.br/post/2026/11/26/47479-ex-crb-hayner-e-preso-por-suspeita-de-obstrucao-de-investigacao",
+      "https://francesnews.com.br/post/2026/11/28/47695-preso-em-operacao-contra-o-trafico-ex-crb-hayner-ganha-homenagem-do-vila-nova-na-festa-do-acesso"
     ],
     "ge_crb": [
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/08/17/proximos-adversarios-crb-e-athletic-tem-a-melhor-campanha-do-returno-da-serie-b.ghtml",
@@ -6055,7 +6057,10 @@
       "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/27/vila-nova-volta-a-serie-a-depois-de-41-anos-e-poe-fim-a-jejum-historico-na-elite.ghtml",
       "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/27/respeita-seu-pai-torcida-do-vila-nova-provoca-adson-batista-em-festa-de-acesso-historico.ghtml",
       "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/28/analise-vila-nova-persiste-no-caminho-certo-e-coroa-bom-planejamento-com-acesso-inedito.ghtml",
-      "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/28/vila-nova-supera-traumas-e-conquista-o-acesso-para-a-serie-a-de-2027.ghtml"
+      "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/28/vila-nova-supera-traumas-e-conquista-o-acesso-para-a-serie-a-de-2027.ghtml",
+      "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/28/destaque-da-temporada-joao-vieira-celebra-acesso-colocamos-nosso-nome-na-historia-do-vila.ghtml",
+      "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/28/vila-nova-sera-o-unico-clube-goiano-na-serie-a-pela-primeira-vez.ghtml",
+      "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/28/guto-elogia-torcida-do-vila-e-deixa-futuro-em-aberto-apos-acesso-quero-estar-onde-sou-feliz.ghtml"
     ]
   }
 }
