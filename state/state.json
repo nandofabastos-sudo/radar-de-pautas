@@ -648,8 +648,6 @@
       "yt:video:uX_QPqwwxtI"
     ],
     "remo100_rss": [
-      "https://www.remo100porcento.com/?p=118919",
-      "https://www.remo100porcento.com/?p=118927",
       "https://www.remo100porcento.com/?p=118921",
       "https://www.remo100porcento.com/?p=118930",
       "https://www.remo100porcento.com/?p=118932",
@@ -947,7 +945,9 @@
       "https://www.remo100porcento.com/?p=120290",
       "https://www.remo100porcento.com/?p=120266",
       "https://www.remo100porcento.com/?p=120296",
-      "https://www.remo100porcento.com/?p=120268"
+      "https://www.remo100porcento.com/?p=120268",
+      "https://www.remo100porcento.com/?p=120299",
+      "https://www.remo100porcento.com/?p=120302"
     ],
     "clubedoremo_site": [
       "https://clubedoremo.com.br/ler-noticia.php?id=4111",
@@ -1009,7 +1009,6 @@
       "https://clubedoremo.com.br/ler-noticia.php?id=4176"
     ],
     "dol_remo": [
-      "https://dol.com.br/esporte/remo/963271/remo-fica-a-8-pontos-de-sair-do-z-4-veja-a-classificacao",
       "https://dol.com.br/esporte/remo/963289/confusao-entre-torcedores-e-registrada-antes-de-remo-x-santos",
       "https://dol.com.br/esporte/remo/963322/remo-chega-a-987-de-risco-de-rebaixamento-na-serie-a",
       "https://dol.com.br/esporte/remo/963339/remo-chega-a-dois-meses-sem-vencer-e-afunda-na-temporada",
@@ -1308,7 +1307,8 @@
       "https://dol.com.br/esporte/remo/969566/carpini-comenta-possibilidade-de-renovacao-com-o-remo-vou-avaliar",
       "https://dol.com.br/esporte/remo/969570/remo-anuncia-ingressos-a-partir-de-r-30-para-jogo-contra-o-corinthians",
       "https://dol.com.br/esporte/remo/969586/poveda-lamenta-sequencia-de-erros-do-remo-resumiu-nosso-campeonato",
-      "https://dol.com.br/esporte/remo/969588/torcida-do-remo-critica-precos-dos-ingressos-contra-o-corinthians"
+      "https://dol.com.br/esporte/remo/969588/torcida-do-remo-critica-precos-dos-ingressos-contra-o-corinthians",
+      "https://dol.com.br/esporte/remo/969613/ct-rei-da-amazonia-remo-projeta-inicio-dos-treinos-para-fevereiro-de-2027"
     ],
     "rs_live_sports_youtube": [
       "yt:video:lwWWXsS3evo",
@@ -2798,7 +2798,6 @@
       "8730"
     ],
     "dol_paysandu": [
-      "https://dol.com.br/esporte/paysandu/962139/paysandu-perde-para-o-brusque-no-mangueirao-e-estreia-mal-no-quadrangular",
       "https://dol.com.br/esporte/paysandu/962149/paysandu-uma-vergonha-dispara-tuma-contra-arbitragem-apos-derrota",
       "https://dol.com.br/esporte/paysandu/962160/gustavo-henrique-pede-desculpas-a-torcida-apos-derrota-do-paysandu",
       "https://dol.com.br/esporte/paysandu/962166/apos-derrota-junior-rocha-admite-falhas-e-mira-reacao-do-paysandu",
@@ -3097,7 +3096,8 @@
       "https://dol.com.br/esporte/paysandu/969576/paysandu-apresenta-projeto-de-ampliacao-da-curuzu-para-20-mil-lugares",
       "https://dol.com.br/esporte/paysandu/969577/paysandu-anuncia-contratacao-do-volante-riquelmy-ate-o-fim-de-2027",
       "https://dol.com.br/esporte/paysandu/969582/paysandu-define-data-da-apresentacao-do-elenco-e-inicio-da-pre-temporada",
-      "https://dol.com.br/esporte/paysandu/969584/paysandu-assume-100-dos-salarios-de-biazus-em-acordo-com-a-portuguesa"
+      "https://dol.com.br/esporte/paysandu/969584/paysandu-assume-100-dos-salarios-de-biazus-em-acordo-com-a-portuguesa",
+      "https://dol.com.br/esporte/paysandu/969617/maia-critica-reintegracao-de-castro-no-paysandu-foi-a-gota-dagua"
     ],
     "oliberal_paysandu": [
       "https://www.oliberal.com/esportes/paysandu/se-a-serie-c-terminasse-hoje-qual-seria-o-grupo-do-paysandu-na-fase-decisiva-1.1158544",
@@ -4006,7 +4006,9 @@
       "yt:video:bkhUjbN-6pk",
       "yt:video:WQ2ksJxo9j8",
       "yt:video:5AHPD2n2dVc",
-      "yt:video:cTyEIN-rtbY"
+      "yt:video:cTyEIN-rtbY",
+      "yt:video:7phFusLKkz8",
+      "yt:video:jJt89XukJO8"
     ],
     "tribuna_hoje_crb": [
       "https://tribunahoje.com/noticias/esportes/2026/08/05/190560-cbf-reconhece-titulos-do-crb-que-ultrapassa-csa",
@@ -4542,7 +4544,6 @@
       "https://francesnews.com.br/post/2026/11/26/47479-ex-crb-hayner-e-preso-por-suspeita-de-obstrucao-de-investigacao"
     ],
     "ge_crb": [
-      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/08/16/fabio-matias-gosta-da-competitivadade-do-crb-e-projeta-briga-pelo-g6.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/08/17/proximos-adversarios-crb-e-athletic-tem-a-melhor-campanha-do-returno-da-serie-b.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/08/17/matematica-do-acesso-veja-como-estao-as-chances-do-crb-depois-de-tropeco-em-casa.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/08/18/crb-chega-a-quatro-jogos-sem-sofrer-gol-e-fabio-matias-destaca-linha-de-defesa-estabilizada.ghtml",
@@ -4841,7 +4842,8 @@
       "https://ge.globo.com/al/futebol/noticia/2026/11/26/aloisio-chulapa-lembra-dia-em-que-maqueiro-se-lesionou-ao-carrega-lo-assista.ghtml",
       "https://ge.globo.com/mt/futebol/times/mixto/noticia/2026/11/26/mixto-anuncia-reforcos-com-passagens-por-boavista-rj-primavera-sp-e-crb.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/11/27/pc-gusmao-faz-balanco-do-trabalho-no-crb-e-nao-confirma-permanencia.ghtml",
-      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/11/27/italo-rodrigues-deixa-o-sport-e-pode-fechar-com-o-crb.ghtml"
+      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/11/27/italo-rodrigues-deixa-o-sport-e-pode-fechar-com-o-crb.ghtml",
+      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/11/28/em-busca-do-hexa-crb-tem-seis-jogos-pelo-alagoano-em-janeiro-confira.ghtml"
     ]
   },
   "goias": {
@@ -6052,7 +6054,8 @@
       "https://ge.globo.com/go/futebol/brasileirao-serie-b/noticia/2026/11/27/rei-do-acesso-guto-ferreira-coloca-vila-nova-na-serie-a-e-sobe-pela-quinta-vez-na-carreira.ghtml",
       "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/27/vila-nova-volta-a-serie-a-depois-de-41-anos-e-poe-fim-a-jejum-historico-na-elite.ghtml",
       "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/27/respeita-seu-pai-torcida-do-vila-nova-provoca-adson-batista-em-festa-de-acesso-historico.ghtml",
-      "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/28/analise-vila-nova-persiste-no-caminho-certo-e-coroa-bom-planejamento-com-acesso-inedito.ghtml"
+      "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/28/analise-vila-nova-persiste-no-caminho-certo-e-coroa-bom-planejamento-com-acesso-inedito.ghtml",
+      "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/28/vila-nova-supera-traumas-e-conquista-o-acesso-para-a-serie-a-de-2027.ghtml"
     ]
   }
 }
