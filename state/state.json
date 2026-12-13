@@ -706,11 +706,10 @@
       "yt:video:4P-xqafTMd8",
       "yt:video:mC7khKDi-GY",
       "yt:video:hLLoWp2dJnw",
-      "yt:video:sqj6Jw1BMGg"
+      "yt:video:sqj6Jw1BMGg",
+      "yt:video:azRlRz0mNvo"
     ],
     "remo100_rss": [
-      "https://www.remo100porcento.com/?p=119317",
-      "https://www.remo100porcento.com/?p=119319",
       "https://www.remo100porcento.com/?p=119324",
       "https://www.remo100porcento.com/?p=119326",
       "https://www.remo100porcento.com/?p=119328",
@@ -1008,7 +1007,9 @@
       "https://www.remo100porcento.com/?p=120560",
       "https://www.remo100porcento.com/?p=120520",
       "https://www.remo100porcento.com/?p=120568",
-      "https://www.remo100porcento.com/?p=120574"
+      "https://www.remo100porcento.com/?p=120574",
+      "https://www.remo100porcento.com/?p=120590",
+      "https://www.remo100porcento.com/?p=120598"
     ],
     "clubedoremo_site": [
       "https://clubedoremo.com.br/ler-noticia.php?id=4111",
@@ -1070,10 +1071,6 @@
       "https://clubedoremo.com.br/ler-noticia.php?id=4176"
     ],
     "dol_remo": [
-      "https://dol.com.br/esporte/remo/964386/quem-saiu-do-remo-em-2026-veja-os-numeros-e-destinos",
-      "https://dol.com.br/esporte/remo/964394/marcelinho-no-ataque-carpini-esboca-o-remo-para-pegar-o-gremio",
-      "https://dol.com.br/esporte/remo/964409/remo-lanca-camisa-em-alusao-ao-outubro-rosa-veja-quanto-custa",
-      "https://dol.com.br/esporte/remo/964458/precisamos-comecar-a-vencer-diz-picco-antes-de-remo-x-gremio",
       "https://dol.com.br/esporte/remo/964494/remo-investe-em-ativos-e-ja-tem-elenco-encaminhado-para-2027-diz-tonhao",
       "https://dol.com.br/esporte/remo/964502/patrick-pede-remo-com-postura-de-final-contra-o-gremio",
       "https://dol.com.br/esporte/remo/964557/marcelo-rangel-convoca-torcida-do-remo-para-decisao-com-o-gremio",
@@ -1369,7 +1366,11 @@
       "https://dol.com.br/esporte/remo/970827/remo-anuncia-contratacao-do-zagueiro-alan-empereur-ate-o-fim-de-2028",
       "https://dol.com.br/esporte/remo/970832/remo-supera-proposta-da-chapecoense-e-encaminha-acerto-com-fernandinho",
       "https://dol.com.br/esporte/remo/970863/remo-anuncia-italo-carvalho-artilheiro-do-paysandu-em-2026",
-      "https://dol.com.br/esporte/remo/970866/italo-carvalho-apaga-fotos-do-paysandu-apos-acerto-com-o-remo"
+      "https://dol.com.br/esporte/remo/970866/italo-carvalho-apaga-fotos-do-paysandu-apos-acerto-com-o-remo",
+      "https://dol.com.br/esporte/remo/970895/botafogo-sinaliza-compra-milionaria-por-kadu-e-remo-aguarda-definicao",
+      "https://dol.com.br/esporte/remo/970899/remo-renova-com-goleiro-ygor-vinhas-ate-o-fim-da-temporada-2028",
+      "https://dol.com.br/esporte/remo/970901/ex-paysandu-italo-destaca-a-grandeza-do-remo-em-anuncio-oficial",
+      "https://dol.com.br/esporte/remo/970911/remo-cotado-para-a-camisa-10-jean-lucas-fica-distante-do-baenao"
     ],
     "rs_live_sports_youtube": [
       "yt:video:lwWWXsS3evo",
@@ -1875,7 +1876,6 @@
       "https://www.oliberal.com/esportes/remo/remo-acerta-permanencia-de-goleiro-ate-o-final-de-2028-1.1203830"
     ],
     "ge_remo": [
-      "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/09/01/analise-no-melhor-jogo-do-ano-remo-aprende-com-o-coritiba-que-eficiencia-vale-mais-que-volume.ghtml",
       "https://ge.globo.com/gato-mestre/noticia/2026/09/01/classificacao-do-returno-atletico-lidera-sao-paulo-e-vasco-deixam-o-z-4-botafogo-e-corinthians-entram.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/09/01/cbf-detalha-rodadas-27-a-30-da-serie-a-veja-os-jogos-do-remo.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/09/01/remo-chega-ao-maior-jejum-de-vitorias-em-2026-apos-reves-para-o-coritiba.ghtml",
@@ -2174,7 +2174,8 @@
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/10/remo-discute-realizar-pre-temporada-de-2027-em-castanhal.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/11/remo-acerta-renovacao-com-marcelinho-por-duas-temporadas.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/11/remo-anuncia-a-contratacao-de-zagueiro-para-serie-b.ghtml",
-      "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/12/remo-anuncia-atacante-italo-artilheiro-do-paysandu-em-2026.ghtml"
+      "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/12/remo-anuncia-atacante-italo-artilheiro-do-paysandu-em-2026.ghtml",
+      "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/12/remo-renova-com-goleiro-ygor-vinhas.ghtml"
     ]
   },
   "paysandu": {
@@ -2841,7 +2842,8 @@
       "yt:video:qlCuuy2w_2s",
       "yt:video:1HimSuj0yk0",
       "yt:video:fChlW4uWkzQ",
-      "yt:video:q8BZu18wEnI"
+      "yt:video:q8BZu18wEnI",
+      "yt:video:fgxw6cTzoMc"
     ],
     "paysandu_site": [
       "8646",
@@ -2931,8 +2933,6 @@
       "8741"
     ],
     "dol_paysandu": [
-      "https://dol.com.br/esporte/paysandu/962717/complicado-buscar-forcas-diz-marcinho-apos-derrota-do-paysandu",
-      "https://dol.com.br/esporte/paysandu/962724/chances-de-acesso-do-paysandu-caem-para-14-aponta-site",
       "https://dol.com.br/esporte/paysandu/962731/paysandu-anuncia-o-tecnico-mazola-jr-para-mais-um-acesso",
       "https://dol.com.br/esporte/paysandu/962745/junior-rocha-deixa-o-paysandu-com-tres-titulos-fui-muito-feliz",
       "https://dol.com.br/esporte/paysandu/962749/de-volta-apos-12-anos-relembre-a-saida-conturbada-de-mazola-no-paysandu",
@@ -3230,7 +3230,9 @@
       "https://dol.com.br/esporte/paysandu/970757/impasse-na-renovacao-contratual-pode-tirar-kaua-hinkel-do-paysandu",
       "https://dol.com.br/esporte/paysandu/970781/willian-bigode-no-paysandu-entenda-os-bastidores",
       "https://dol.com.br/esporte/paysandu/970841/veja-os-jogadores-que-irao-defender-o-paysandu-na-temporada-2027",
-      "https://dol.com.br/esporte/paysandu/970846/castro-mira-acesso-do-paysandu-e-diz-precisamos-acertar-os-erros"
+      "https://dol.com.br/esporte/paysandu/970846/castro-mira-acesso-do-paysandu-e-diz-precisamos-acertar-os-erros",
+      "https://dol.com.br/esporte/paysandu/970891/caio-mello-renova-com-o-paysandu-e-fica-no-clube-ate-o-fim-de-2027",
+      "https://dol.com.br/esporte/paysandu/970908/paysandu-anuncia-novos-planos-de-socios-com-beneficios-exclusivos"
     ],
     "oliberal_paysandu": [
       "https://www.oliberal.com/esportes/paysandu/com-ingressos-a-r-10-paysandu-inicia-venda-de-para-o-jogo-contra-o-maringa-1.1160990",
@@ -3786,7 +3788,8 @@
       "https://ge.globo.com/pa/futebol/noticia/2026/12/10/italo-no-remo-relembre-atletas-que-atravessaram-a-almirante.ghtml",
       "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/11/castro-destaca-confianca-em-ignacio-e-se-diz-mais-tranquilo-apos-afastamento.ghtml",
       "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/11/remanescente-renan-castro-exalta-ignacio-neto-e-sonho-do-acesso-com-o-paysandu.ghtml",
-      "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/12/paysandu-divulga-novos-planos-de-socios-com-mensalidades-a-partir-de-r-100-veja-valores-e-beneficios.ghtml"
+      "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/12/paysandu-divulga-novos-planos-de-socios-com-mensalidades-a-partir-de-r-100-veja-valores-e-beneficios.ghtml",
+      "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/12/paysandu-e-caio-mello-chegam-em-acordo-por-renovacao.ghtml"
     ]
   },
   "crb": {
