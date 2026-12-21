@@ -175,7 +175,9 @@
       "yt:video:Ussq6UbQT0g",
       "yt:video:IP6ojrYWMdA",
       "yt:video:OfICM390lk8",
-      "yt:video:avFyNoHoNEI"
+      "yt:video:avFyNoHoNEI",
+      "yt:video:UtIle5Os70s",
+      "yt:video:Wpe7x86_ONg"
     ],
     "leao_azulino_youtube": [
       "yt:video:LiOFOu_8Xvo",
@@ -425,7 +427,8 @@
       "yt:video:WHtIatp6ywU",
       "yt:video:r4PjuL_dSQg",
       "yt:video:EYIwBQAUmbY",
-      "yt:video:d2fsPu4_PIw"
+      "yt:video:d2fsPu4_PIw",
+      "yt:video:SkTLOXTjauA"
     ],
     "chaves_remista_youtube": [
       "yt:video:_eRkQs4wlMg",
@@ -730,9 +733,6 @@
       "yt:video:ThtytWnhhRQ"
     ],
     "remo100_rss": [
-      "https://www.remo100porcento.com/?p=119543",
-      "https://www.remo100porcento.com/?p=119545",
-      "https://www.remo100porcento.com/?p=119547",
       "https://www.remo100porcento.com/?p=119549",
       "https://www.remo100porcento.com/?p=119552",
       "https://www.remo100porcento.com/?p=119554",
@@ -1029,7 +1029,10 @@
       "https://www.remo100porcento.com/?p=120765",
       "https://www.remo100porcento.com/?p=120768",
       "https://www.remo100porcento.com/?p=120771",
-      "https://www.remo100porcento.com/?p=120775"
+      "https://www.remo100porcento.com/?p=120775",
+      "https://www.remo100porcento.com/?p=120777",
+      "https://www.remo100porcento.com/?p=120779",
+      "https://www.remo100porcento.com/?p=120782"
     ],
     "clubedoremo_site": [
       "https://clubedoremo.com.br/ler-noticia.php?id=4111",
@@ -1091,7 +1094,6 @@
       "https://clubedoremo.com.br/ler-noticia.php?id=4176"
     ],
     "dol_remo": [
-      "https://dol.com.br/esporte/remo/965032/david-braga-marca-pela-primeira-vez-no-remo-mas-lamenta-resultado",
       "https://dol.com.br/esporte/remo/965033/remo-reune-lances-polemicos-e-questiona-arbitragem-apos-empate-com-o-gremio",
       "https://dol.com.br/esporte/remo/965060/remo-atolado-no-z-4-a-classificacao-da-serie-a-apos-a-29-rodada",
       "https://dol.com.br/esporte/remo/965106/com-inflamacao-no-joelho-tchamba-desfalca-o-remo-diante-do-vasco",
@@ -1390,7 +1392,8 @@
       "https://dol.com.br/esporte/remo/971518/remo-acelera-obras-nos-campos-do-ct-e-avanca-na-construcao-do-nasp",
       "https://dol.com.br/esporte/remo/971517/socio-torcedor-remo-supera-15-mil-cadastros-e-busca-chegar-aos-20-mil",
       "https://dol.com.br/esporte/remo/971545/remo-anuncia-marcinho-e-encaminha-retorno-de-reynaldo",
-      "https://dol.com.br/esporte/remo/971562/entre-vices-e-quedas-remo-fecha-2026-com-avanco-estrutural-em-obras-do-ct"
+      "https://dol.com.br/esporte/remo/971562/entre-vices-e-quedas-remo-fecha-2026-com-avanco-estrutural-em-obras-do-ct",
+      "https://dol.com.br/esporte/remo/971587/bicampeao-da-libertadores-alan-empereur-e-o-novo-camisa-33-do-remo"
     ],
     "rs_live_sports_youtube": [
       "yt:video:lwWWXsS3evo",
@@ -1604,9 +1607,6 @@
       "yt:video:Fb6On56PKiE"
     ],
     "oliberal_remo": [
-      "https://www.oliberal.com/esportes/remo/taliari-defende-remo-mais-ofensivo-e-cutuca-estilo-de-jogo-de-conde-dificil-so-se-defender-1.1172335",
-      "https://www.oliberal.com/esportes/remo/tchamba-faz-historia-pelo-remo-em-camaroes-x-comores-1.1172412",
-      "https://www.oliberal.com/esportes/remo/gremio-renato-gaucho-podera-ter-4-retornos-ao-time-contra-o-remo-em-belem-1.1172592",
       "https://www.oliberal.com/esportes/remo/vice-de-tonhao-milton-campos-deve-ser-candidato-a-presidencia-do-remo-em-novembro-1.1172622",
       "https://www.oliberal.com/esportes/remo/renato-gaucho-tera-dois-desfalques-para-duelo-com-o-remo-1.1172706",
       "https://www.oliberal.com/esportes/remo/em-fase-final-de-recuperacao-joao-lucas-deve-retornar-ao-remo-em-outubro-1.1172741",
@@ -1903,7 +1903,10 @@
       "https://www.oliberal.com/esportes/remo/mercado-em-stand-by-dificulta-saida-de-jaja-do-remo-entenda-a-situacao-1.1205756",
       "https://www.oliberal.com/esportes/remo/remo-inicia-feirao-do-socio-torcedor-com-planos-a-partir-e-r-9-99-1.1205783",
       "https://www.oliberal.com/esportes/remo/apos-avaliacoes-no-baenao-remo-comeca-trabalhos-fisicos-nesta-segunda-21-1.1206126",
-      "https://www.oliberal.com/esportes/remo/fenomeno-azul-remo-alcanca-marca-de-15-mil-socios-e-comemora-adesao-1.1206234"
+      "https://www.oliberal.com/esportes/remo/fenomeno-azul-remo-alcanca-marca-de-15-mil-socios-e-comemora-adesao-1.1206234",
+      "https://www.oliberal.com/esportes/remo/lembra-dele-presidente-do-remo-confirma-retorno-de-meia-atacante-apos-10-anos-1.1206252",
+      "https://www.oliberal.com/esportes/remo/copa-2027-coreia-do-sul-visita-estadios-de-belem-para-definir-sede-de-treinos-1.1206347",
+      "https://www.oliberal.com/esportes/remo/contrato-de-italo-com-o-remo-tem-gatilho-em-caso-de-acesso-a-serie-a-1.1206373"
     ],
     "ge_remo": [
       "https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2026/09/03/brocador-x-valotelli-remo-e-flamengo-contavam-com-elencos-modestos-no-ultimo-encontro-em-belem.ghtml",
@@ -2461,7 +2464,8 @@
       "yt:video:exNZAOvouMc",
       "yt:video:keT3fnqhUII",
       "yt:video:q9bTwtelYQI",
-      "yt:video:OdTJM_Eyzec"
+      "yt:video:OdTJM_Eyzec",
+      "yt:video:mE-x6HFnDF0"
     ],
     "meu_paysandu_youtube": [
       "yt:video:XK0L6svQBYg",
@@ -3011,7 +3015,6 @@
       "8745"
     ],
     "dol_paysandu": [
-      "https://dol.com.br/esporte/paysandu/963293/paysandu-vacila-cede-empate-e-afunda-na-lanterna-do-quadrangular",
       "https://dol.com.br/esporte/paysandu/963299/a-gente-fica-frustrado-mas-vamos-lutar-diz-carrerete-apos-empate-do-paysandu",
       "https://dol.com.br/esporte/paysandu/963302/torcedores-do-paysandu-trocam-agressoes-apos-empate-na-curuzu",
       "https://dol.com.br/esporte/paysandu/963304/tem-uma-vaga-aberta-diz-mazola-que-cobra-intensidade-do-paysandu",
@@ -3310,11 +3313,10 @@
       "https://dol.com.br/esporte/paysandu/971425/paysandu-de-ignacio-neto-comeca-a-ganhar-forma-para-a-temporada-2027",
       "https://dol.com.br/esporte/paysandu/971437/alysson-dutra-projeta-trajetoria-no-paysandu-quero-fazer-historia",
       "https://dol.com.br/esporte/paysandu/971496/apesar-de-elenco-definido-paysandu-nao-descarta-novos-reforcos-para-2027",
-      "https://dol.com.br/esporte/paysandu/971508/autor-de-gol-na-final-contra-o-remo-kaua-hinkel-se-despede-do-paysandu"
+      "https://dol.com.br/esporte/paysandu/971508/autor-de-gol-na-final-contra-o-remo-kaua-hinkel-se-despede-do-paysandu",
+      "https://dol.com.br/esporte/paysandu/971572/paysandu-aposta-em-forca-bruta-para-encarar-a-temporada-2027"
     ],
     "oliberal_paysandu": [
-      "https://www.oliberal.com/esportes/paysandu/caio-mello-faz-balanco-da-temporada-com-o-paysandu-muito-aprendizado-1.1161965",
-      "https://www.oliberal.com/esportes/paysandu/marcinho-participa-de-treino-e-fica-perto-de-retornar-ao-paysandu-1.1161940",
       "https://www.oliberal.com/esportes/paysandu/kukri-encaminha-acerto-com-o-paysandu-ate-o-final-do-parazao-saiba-detalhes-1.1161743",
       "https://www.oliberal.com/esportes/paysandu/lobo-mau-aparece-fantasiado-de-arabe-antes-de-paysandu-x-maringa-1.1162663",
       "https://www.oliberal.com/esportes/paysandu/lateral-que-conquistou-o-acesso-com-o-paysandu-anuncia-a-aposentadoria-1.1162264",
@@ -3612,7 +3614,9 @@
       "https://www.oliberal.com/esportes/paysandu/paysandu-inclui-direito-a-voto-no-socio-torcedor-saiba-os-detalhes-1.1205473",
       "https://www.oliberal.com/esportes/paysandu/melhor-zagueiro-da-serie-d-2026-alysson-dutra-assina-contrato-com-paysandu-1.1205610",
       "https://www.oliberal.com/esportes/paysandu/paysandu-teve-29-passagens-de-tecnicos-em-10-anos-ignacio-tenta-mudar-cenario-1.1205409",
-      "https://www.oliberal.com/esportes/paysandu/volante-do-paysandu-exalta-trabalho-de-ignacio-neto-e-cita-compromisso-do-elenco-1.1206115"
+      "https://www.oliberal.com/esportes/paysandu/volante-do-paysandu-exalta-trabalho-de-ignacio-neto-e-cita-compromisso-do-elenco-1.1206115",
+      "https://www.oliberal.com/esportes/paysandu/atacante-se-despede-do-paysandu-com-4-titulos-e-provoca-o-remo-nas-redes-sociais-1.1206308",
+      "https://www.oliberal.com/esportes/paysandu/com-11-gols-em-2026-atacante-deixa-o-paysandu-e-fecha-com-time-da-serie-b-1.1206339"
     ],
     "ge_paysandu": [
       "https://ge.globo.com/rn/futebol/noticia/2026/08/03/zagueiro-destaque-do-america-rn-na-serie-d-acerta-com-o-paysandu.ghtml",
@@ -4107,7 +4111,8 @@
       "https://www.crboficial.com.br/futebol/crb-inicia-pre-temporada-2027-e-apresenta-novo-executivo-de-futebol-italo-rodrigues",
       "https://www.crboficial.com.br/futebol/crb-inicia-exames-cardiologicos-e-odontologicos-na-pre-temporada",
       "https://www.crboficial.com.br/futebol/crb-realiza-reforma-no-campo-2-do-ct-ninho-do-galo",
-      "https://www.crboficial.com.br/futebol/crb-apresenta-os-laterais-leo-maia-e-rai-lopes-no-ct-ninho-do-galo"
+      "https://www.crboficial.com.br/futebol/crb-apresenta-os-laterais-leo-maia-e-rai-lopes-no-ct-ninho-do-galo",
+      "https://www.crboficial.com.br/futebol/crb-entrega-presentes-de-natal-a-alunos-da-rede-municipal-de-maceio"
     ],
     "alagoas_alerta_crb": [
       "https://www.alagoasalerta.com.br/noticia/lyncon-ganha-espaco-no-crb-com-fabio-matias-e-destaca-confianca-do-treinador",
@@ -4293,7 +4298,8 @@
       "yt:video:6W8G-KdOVX0",
       "yt:video:Dp9tZ-CyryA",
       "yt:video:kIiEJ-PmjC0",
-      "yt:video:bALZLZTnbIM"
+      "yt:video:bALZLZTnbIM",
+      "yt:video:WubTUVwaRZM"
     ],
     "tribuna_hoje_crb": [
       "https://tribunahoje.com/noticias/esportes/2026/08/05/190560-cbf-reconhece-titulos-do-crb-que-ultrapassa-csa",
@@ -4466,10 +4472,6 @@
       "https://tribunahoje.com/noticias/esportes/2026/12/19/201459-crb-encaminha-contratacao-de-volante-breno-ex-botafogo-para-a-proxima-temporada"
     ],
     "gazeta_alagoas_crb": [
-      "https://www.gazetaweb.com/noticias/esportes/alagoano/vice-do-crb-eduardo-marinho-exalta-pesquisa-e-reconhecimento-oficial-de-titulos-alagoanos-927143",
-      "https://www.gazetaweb.com/noticias/esportes/alagoano/casagrande-celebra-reconhecimento-de-titulos-do-crb-valorizar-ainda-mais-a-historia-927158",
-      "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-obtem-certificado-de-clube-formador-da-cbf-entenda-a-importancia-do-selo-927188",
-      "https://www.gazetaweb.com/noticias/esportes/alagoano/reforco-do-crb-estevao-destaca-evolucao-fisica-e-briga-por-vaga-no-meio-campo-927305",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/fabio-matias-ve-crb-alinhado-a-sua-filosofia-e-o-time-que-mais-se-encaixa-na-minha-ideia-927426",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/mario-marroquim-comenta-criacao-de-livro-e-memorial-do-crb-resgate-do-clube-e-da-cidade-927625",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/marroquim-cita-proximos-passos-dentro-e-fora-de-campo-sob-sua-gestao-no-crb-927626",
@@ -4765,7 +4767,11 @@
       "https://www.gazetaweb.com/noticias/esportes/alagoano/vitor-caetano-destaca-perseveranca-apos-titularidade-no-crb-em-2026-nada-e-por-acaso-966407",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/fabio-matias-deixa-o-crb-e-aceita-proposta-do-sport-966424",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/fabio-matias-se-despede-do-crb-nas-redes-gratidao-por-tudo-o-que-vivemos-966445",
-      "https://www.gazetaweb.com/noticias/esportes/alagoano/do-risco-de-queda-a-briga-pelo-acesso-os-numeros-de-fabio-matias-no-comando-do-crb-966453"
+      "https://www.gazetaweb.com/noticias/esportes/alagoano/do-risco-de-queda-a-briga-pelo-acesso-os-numeros-de-fabio-matias-no-comando-do-crb-966453",
+      "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-oficializa-saida-de-fabio-matias-apos-pagamento-de-multa-966614",
+      "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-oficializa-contratacao-do-volante-breno-ex-figueirense-966619",
+      "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-anuncia-a-contratacao-do-lateral-esquerdo-riquelme-966625",
+      "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-anuncia-contratacao-do-atacante-caio-matheus-destaque-na-base-do-sao-paulo-966634"
     ],
     "frances_news_crb": [
       "https://francesnews.com.br/post/2026/08/26/34314-crb-instala-fachada-de-maior-campeao-de-alagoas-apos-reconhecimento-da-cbf",
@@ -4874,12 +4880,10 @@
       "https://francesnews.com.br/post/2026/12/15/49673-morre-ze-roberto-idolo-do-csa-e-autor-do-gol-que-barrou-penta-do-crb",
       "https://francesnews.com.br/post/2026/12/15/49676-negociacao-por-thiaguinho-trava-mas-abner-ainda-pode-reforcar-o-crb",
       "https://francesnews.com.br/post/2026/12/18/50168-crb-apresenta-leo-maia-e-rai-lopes-como-reforcos-para-a-proxima-temporada",
-      "https://francesnews.com.br/post/2026/12/19/50205-sport-acerta-com-fabio-matias-e-deve-pagar-multa-ao-crb-diz-ge"
+      "https://francesnews.com.br/post/2026/12/19/50205-sport-acerta-com-fabio-matias-e-deve-pagar-multa-ao-crb-diz-ge",
+      "https://francesnews.com.br/post/2026/12/21/50443-crb-oficializa-contratacao-de-volante-de-26-anos-com-passagem-pelo-botafogo"
     ],
     "ge_crb": [
-      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/08/31/ex-sao-jose-anderson-dias-e-apresentado-pelo-crb-evolucao-na-carreira.ghtml",
-      "https://ge.globo.com/al/futebol/noticia/2026/08/31/marroquim-anuncia-mais-um-reforco-para-o-crb-e-avisa-nao-sai-ninguem.ghtml",
-      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/09/01/crb-recebe-na-proxima-sexta-o-segundo-pior-vistante-da-serie-b.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/09/01/crb-embala-no-returno-enquanto-adversarios-diretos-tropecam-veja-os-numeros-da-serie-b.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/09/02/mikael-lidera-disputa-com-pedro-e-flaco-lopez-e-crb-ignora-assedio-ao-artilheiro-do-brasil.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/09/02/ex-executivo-do-crb-ari-barros-diz-estar-emocionado-com-a-temporada-de-mikael-lutou-muito-por-isso.ghtml",
@@ -5176,7 +5180,10 @@
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/18/marcos-lima-verde-explica-planejamento-do-crb-para-realizar-trabalho-na-pre-temporada.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/18/rai-lopes-e-apresentado-pelo-crb-e-comenta-lesao-na-coxa-fui-pego-de-surpresa.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/19/crb-define-perfil-para-novo-tecnico-e-matias-se-despede-consciencia-de-ter-entregue-o-meu-melhor.ghtml",
-      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/20/o-outro-lado-saiba-os-fatores-que-pesaram-na-decisao-de-fabio-matias.ghtml"
+      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/20/o-outro-lado-saiba-os-fatores-que-pesaram-na-decisao-de-fabio-matias.ghtml",
+      "https://ge.globo.com/al/futebol/noticia/2026/12/21/crb-fecha-com-volante-ex-figueirense.ghtml",
+      "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/21/juventude-anuncia-contratacao-de-atacante-thiaguinho-e-zagueiro-vai-para-o-crb.ghtml",
+      "https://ge.globo.com/al/futebol/noticia/2026/12/21/thiaguinho-fecha-com-novo-time-e-crb-fica-mais-perto-de-anunciar-zagueiro.ghtml"
     ]
   },
   "goias": {
@@ -5906,7 +5913,9 @@
       "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/18/roger-silva-e-apresentado-e-espera-resgatar-grandeza-do-goias.ghtml",
       "https://ge.globo.com/volei/noticia/2026/12/18/jogo-da-superliga-dura-mais-de-3h-com-confusao-entre-jogadores-goteiras-e-mae-confundindo-atletas.ghtml",
       "https://ge.globo.com/rs/futebol/noticia/2026/12/19/inter-encaminha-contratacao-do-goleiro-tadeu-do-goias.ghtml",
-      "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/20/goias-acerta-a-contratacao-do-lateral-igor-carius.ghtml"
+      "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/20/goias-acerta-a-contratacao-do-lateral-igor-carius.ghtml",
+      "https://ge.globo.com/rs/futebol/noticia/2026/12/21/gremio-acerta-compra-de-diego-caito-com-o-goias-e-amplia-contrato-com-o-lateral.ghtml",
+      "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/21/goias-oficializa-contratacao-do-zagueiro-fabio-alemao.ghtml"
     ]
   },
   "vila_nova": {
@@ -5956,11 +5965,6 @@
       "yt:video:BiMuOAGQ0aA"
     ],
     "mais_goias_vilanova": [
-      "https://www.maisgoias.com.br/?p=1111111",
-      "https://www.maisgoias.com.br/?p=1113899",
-      "https://www.maisgoias.com.br/?p=1114563",
-      "https://www.maisgoias.com.br/?p=1115023",
-      "https://www.maisgoias.com.br/?p=1114640",
       "https://www.maisgoias.com.br/?p=1115220",
       "https://www.maisgoias.com.br/?p=1115234",
       "https://www.maisgoias.com.br/?p=1115241",
@@ -6255,7 +6259,12 @@
       "https://www.maisgoias.com.br/?p=1180695",
       "https://www.maisgoias.com.br/?p=1180823",
       "https://www.maisgoias.com.br/?p=1180996",
-      "https://www.maisgoias.com.br/?p=1181119"
+      "https://www.maisgoias.com.br/?p=1181119",
+      "https://www.maisgoias.com.br/?p=1181251",
+      "https://www.maisgoias.com.br/?p=1181307",
+      "https://www.maisgoias.com.br/?p=1181398",
+      "https://www.maisgoias.com.br/?p=1181420",
+      "https://www.maisgoias.com.br/?p=1181434"
     ],
     "vilanova_site": [
       "https://www.vilanovafc.com.br/noticias/540-venda-de-ingressos-vila-nova-x-botafogo-sp-serie-b-2026",
