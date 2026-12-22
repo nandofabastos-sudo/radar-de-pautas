@@ -177,7 +177,9 @@
       "yt:video:OfICM390lk8",
       "yt:video:avFyNoHoNEI",
       "yt:video:UtIle5Os70s",
-      "yt:video:Wpe7x86_ONg"
+      "yt:video:Wpe7x86_ONg",
+      "yt:video:awySJn7iwOg",
+      "yt:video:FQMtTMFk1I8"
     ],
     "leao_azulino_youtube": [
       "yt:video:LiOFOu_8Xvo",
@@ -428,10 +430,10 @@
       "yt:video:r4PjuL_dSQg",
       "yt:video:EYIwBQAUmbY",
       "yt:video:d2fsPu4_PIw",
-      "yt:video:SkTLOXTjauA"
+      "yt:video:SkTLOXTjauA",
+      "yt:video:MuzQm7wd4rs"
     ],
     "chaves_remista_youtube": [
-      "yt:video:Vd4bHTepsi0",
       "yt:video:HTVMV7DZYCk",
       "yt:video:zDhv4Sxjo88",
       "yt:video:p3ujy-Hq7y0",
@@ -730,11 +732,10 @@
       "yt:video:py-cHKgAM2k",
       "yt:video:A-RtMRmDYQY",
       "yt:video:ThtytWnhhRQ",
-      "yt:video:d3ufvLTq3OI"
+      "yt:video:d3ufvLTq3OI",
+      "yt:video:WfWZhHvJqc4"
     ],
     "remo100_rss": [
-      "https://www.remo100porcento.com/?p=119552",
-      "https://www.remo100porcento.com/?p=119554",
       "https://www.remo100porcento.com/?p=119556",
       "https://www.remo100porcento.com/?p=119558",
       "https://www.remo100porcento.com/?p=119560",
@@ -1032,7 +1033,9 @@
       "https://www.remo100porcento.com/?p=120777",
       "https://www.remo100porcento.com/?p=120779",
       "https://www.remo100porcento.com/?p=120782",
-      "https://www.remo100porcento.com/?p=120791"
+      "https://www.remo100porcento.com/?p=120791",
+      "https://www.remo100porcento.com/?p=120795",
+      "https://www.remo100porcento.com/?p=120798"
     ],
     "clubedoremo_site": [
       "https://clubedoremo.com.br/ler-noticia.php?id=4111",
@@ -1094,9 +1097,6 @@
       "https://clubedoremo.com.br/ler-noticia.php?id=4176"
     ],
     "dol_remo": [
-      "https://dol.com.br/esporte/remo/965033/remo-reune-lances-polemicos-e-questiona-arbitragem-apos-empate-com-o-gremio",
-      "https://dol.com.br/esporte/remo/965060/remo-atolado-no-z-4-a-classificacao-da-serie-a-apos-a-29-rodada",
-      "https://dol.com.br/esporte/remo/965106/com-inflamacao-no-joelho-tchamba-desfalca-o-remo-diante-do-vasco",
       "https://dol.com.br/esporte/remo/965110/com-dois-desfalques-veja-o-provavel-time-do-remo-contra-o-vasco",
       "https://dol.com.br/esporte/remo/965118/remo-tera-so-dois-zagueiros-disponiveis-contra-o-vasco-veja-a-relacao",
       "https://dol.com.br/esporte/remo/965128/eduardo-melo-mira-sequencia-no-remo-e-duelo-contra-o-vasco",
@@ -1393,7 +1393,10 @@
       "https://dol.com.br/esporte/remo/971517/socio-torcedor-remo-supera-15-mil-cadastros-e-busca-chegar-aos-20-mil",
       "https://dol.com.br/esporte/remo/971545/remo-anuncia-marcinho-e-encaminha-retorno-de-reynaldo",
       "https://dol.com.br/esporte/remo/971562/entre-vices-e-quedas-remo-fecha-2026-com-avanco-estrutural-em-obras-do-ct",
-      "https://dol.com.br/esporte/remo/971587/bicampeao-da-libertadores-alan-empereur-e-o-novo-camisa-33-do-remo"
+      "https://dol.com.br/esporte/remo/971587/bicampeao-da-libertadores-alan-empereur-e-o-novo-camisa-33-do-remo",
+      "https://dol.com.br/esporte/remo/971638/remo-nao-quita-pendencias-no-prazo-e-remarca-pagamento",
+      "https://dol.com.br/esporte/remo/971562/entre-vices-e-quedas-remo-fecha-2026-com-avanco-estrutural",
+      "https://dol.com.br/esporte/remo/971621/preparador-fisico-detalha-plano-do-remo-e-alerta-para-2027"
     ],
     "rs_live_sports_youtube": [
       "yt:video:lwWWXsS3evo",
@@ -1909,7 +1912,6 @@
       "https://www.oliberal.com/esportes/remo/com-promessa-de-precos-acessiveis-remo-e-volt-renovam-ate-2029-1.1206380"
     ],
     "ge_remo": [
-      "https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2026/09/03/brocador-x-valotelli-remo-e-flamengo-contavam-com-elencos-modestos-no-ultimo-encontro-em-belem.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/09/03/marcelinho-projeta-jogo-muito-dificil-em-remo-x-flamengo-e-diz-pontuar-e-o-mais-importante.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/09/04/jaja-treina-com-bola-e-remo-deve-ter-forca-maxima-contra-o-flamengo.ghtml",
       "https://ge.globo.com/gato-mestre/dicas/noticia/2026/09/04/palpites-e-dicas-para-remo-x-flamengo-pelo-brasileirao.ghtml",
@@ -2208,7 +2210,8 @@
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/17/remo-encaminha-contratacao-de-zagueiro-do-atletico-go.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/17/com-proposta-de-renovacao-patrick-deve-definir-futuro-no-remo-ate-o-fim-do-ano.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/17/fora-do-remo-edson-fernando-desperta-interesse-de-clubes-da-serie-a.ghtml",
-      "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/20/remo-divulga-imagens-do-ct-com-avancos-na-area-administrativa-confira.ghtml"
+      "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/20/remo-divulga-imagens-do-ct-com-avancos-na-area-administrativa-confira.ghtml",
+      "https://ge.globo.com/gato-mestre/noticia/2026/12/22/em-sua-primeira-temporada-na-serie-a-em-32-anos-remo-fica-entre-equipes-com-mais-lesoes-no-ano.ghtml"
     ]
   },
   "paysandu": {
@@ -3018,7 +3021,6 @@
       "8745"
     ],
     "dol_paysandu": [
-      "https://dol.com.br/esporte/paysandu/963299/a-gente-fica-frustrado-mas-vamos-lutar-diz-carrerete-apos-empate-do-paysandu",
       "https://dol.com.br/esporte/paysandu/963302/torcedores-do-paysandu-trocam-agressoes-apos-empate-na-curuzu",
       "https://dol.com.br/esporte/paysandu/963304/tem-uma-vaga-aberta-diz-mazola-que-cobra-intensidade-do-paysandu",
       "https://dol.com.br/esporte/paysandu/963325/chance-do-paysandu-subir-para-a-serie-b-cai-para-11",
@@ -3317,7 +3319,8 @@
       "https://dol.com.br/esporte/paysandu/971437/alysson-dutra-projeta-trajetoria-no-paysandu-quero-fazer-historia",
       "https://dol.com.br/esporte/paysandu/971496/apesar-de-elenco-definido-paysandu-nao-descarta-novos-reforcos-para-2027",
       "https://dol.com.br/esporte/paysandu/971508/autor-de-gol-na-final-contra-o-remo-kaua-hinkel-se-despede-do-paysandu",
-      "https://dol.com.br/esporte/paysandu/971572/paysandu-aposta-em-forca-bruta-para-encarar-a-temporada-2027"
+      "https://dol.com.br/esporte/paysandu/971572/paysandu-aposta-em-forca-bruta-para-encarar-a-temporada-2027",
+      "https://dol.com.br/esporte/paysandu/971614/paysandu-celebra-25-anos-do-bi-da-serie-b-em-busca-de-renascimento"
     ],
     "oliberal_paysandu": [
       "https://www.oliberal.com/esportes/paysandu/kukri-encaminha-acerto-com-o-paysandu-ate-o-final-do-parazao-saiba-detalhes-1.1161743",
@@ -4304,7 +4307,8 @@
       "yt:video:kIiEJ-PmjC0",
       "yt:video:bALZLZTnbIM",
       "yt:video:WubTUVwaRZM",
-      "yt:video:4cz8UxtAvWg"
+      "yt:video:4cz8UxtAvWg",
+      "yt:video:-JXULm5j3GY"
     ],
     "tribuna_hoje_crb": [
       "https://tribunahoje.com/noticias/esportes/2026/08/05/190560-cbf-reconhece-titulos-do-crb-que-ultrapassa-csa",
@@ -4475,7 +4479,8 @@
       "https://tribunahoje.com/noticias/esportes/2026/12/18/201386-crb-informa-edema-muscular-em-rai-lopes-reforco-contratado-para-2027",
       "https://tribunahoje.com/noticias/esportes/2026/12/18/201412-crb-apresenta-os-laterais-leo-maia-e-rai-lopes-no-ct-ninho-do-galo",
       "https://tribunahoje.com/noticias/esportes/2026/12/19/201459-crb-encaminha-contratacao-de-volante-breno-ex-botafogo-para-a-proxima-temporada",
-      "https://tribunahoje.com/noticias/esportes/2026/12/21/201555-crb-confirma-saida-de-fabio-matias-apos-pagamento-de-multa-e-anuncia-tres-reforcos-para-2027"
+      "https://tribunahoje.com/noticias/esportes/2026/12/21/201555-crb-confirma-saida-de-fabio-matias-apos-pagamento-de-multa-e-anuncia-tres-reforcos-para-2027",
+      "https://tribunahoje.com/noticias/esportes/2026/12/22/201576-crb-pode-acertar-com-luizinho-lopes"
     ],
     "gazeta_alagoas_crb": [
       "https://www.gazetaweb.com/noticias/esportes/alagoano/fabio-matias-ve-crb-alinhado-a-sua-filosofia-e-o-time-que-mais-se-encaixa-na-minha-ideia-927426",
@@ -5561,7 +5566,8 @@
       "https://www.maisgoias.com.br/?p=1178975",
       "https://www.maisgoias.com.br/?p=1179372",
       "https://www.maisgoias.com.br/?p=1179531",
-      "https://www.maisgoias.com.br/?p=1180980"
+      "https://www.maisgoias.com.br/?p=1180980",
+      "https://www.maisgoias.com.br/?p=1181861"
     ],
     "piriquito_news": [
       "https://www.piriquitonews.com/ler_noticia.php?id=27",
@@ -5922,7 +5928,8 @@
       "https://ge.globo.com/rs/futebol/noticia/2026/12/19/inter-encaminha-contratacao-do-goleiro-tadeu-do-goias.ghtml",
       "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/20/goias-acerta-a-contratacao-do-lateral-igor-carius.ghtml",
       "https://ge.globo.com/rs/futebol/noticia/2026/12/21/gremio-acerta-compra-de-diego-caito-com-o-goias-e-amplia-contrato-com-o-lateral.ghtml",
-      "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/21/goias-oficializa-contratacao-do-zagueiro-fabio-alemao.ghtml"
+      "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/21/goias-oficializa-contratacao-do-zagueiro-fabio-alemao.ghtml",
+      "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/22/jean-lucas-assume-camisa-10-do-goias-e-diz-gostar-da-responsabilidade.ghtml"
     ]
   },
   "vila_nova": {
@@ -5972,7 +5979,6 @@
       "yt:video:BiMuOAGQ0aA"
     ],
     "mais_goias_vilanova": [
-      "https://www.maisgoias.com.br/?p=1115234",
       "https://www.maisgoias.com.br/?p=1115241",
       "https://www.maisgoias.com.br/?p=1115306",
       "https://www.maisgoias.com.br/?p=1115347",
@@ -6271,7 +6277,8 @@
       "https://www.maisgoias.com.br/?p=1181398",
       "https://www.maisgoias.com.br/?p=1181420",
       "https://www.maisgoias.com.br/?p=1181434",
-      "https://www.maisgoias.com.br/?p=1181512"
+      "https://www.maisgoias.com.br/?p=1181512",
+      "https://www.maisgoias.com.br/?p=1181543"
     ],
     "vilanova_site": [
       "https://www.vilanovafc.com.br/noticias/540-venda-de-ingressos-vila-nova-x-botafogo-sp-serie-b-2026",
@@ -6569,7 +6576,8 @@
       "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/20/vila-nova-oficializa-contratacao-do-lateral-direito-eduardo-ribeiro.ghtml",
       "https://ge.globo.com/go/futebol/noticia/2026/12/20/vila-nova-negocia-a-contratacao-do-atacante-fabinho-do-coritiba.ghtml",
       "https://ge.globo.com/mg/futebol/noticia/2026/12/21/cade-as-contratacoes-inicio-de-mercado-tem-escassez-de-anuncios-veja-balanco.ghtml",
-      "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/21/janderson-recebe-proposta-do-futebol-chines-e-esta-de-saida-do-vila-nova.ghtml"
+      "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/21/janderson-recebe-proposta-do-futebol-chines-e-esta-de-saida-do-vila-nova.ghtml",
+      "https://ge.globo.com/go/futebol/brasileirao-serie-a/noticia/2026/12/22/vila-nova-x-flamengo-estreia-dos-dois-times-no-brasileirao-sera-em-brasilia.ghtml"
     ]
   }
 }
