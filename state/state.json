@@ -740,7 +740,6 @@
       "yt:video:vLHp0EHXYeY"
     ],
     "remo100_rss": [
-      "https://www.remo100porcento.com/?p=119574",
       "https://www.remo100porcento.com/?p=119576",
       "https://www.remo100porcento.com/?p=119582",
       "https://www.remo100porcento.com/?p=119584",
@@ -1039,7 +1038,8 @@
       "https://www.remo100porcento.com/?p=120815",
       "https://www.remo100porcento.com/?p=120823",
       "https://www.remo100porcento.com/?p=120817",
-      "https://www.remo100porcento.com/?p=120820"
+      "https://www.remo100porcento.com/?p=120820",
+      "https://www.remo100porcento.com/?p=120831"
     ],
     "clubedoremo_site": [
       "https://clubedoremo.com.br/ler-noticia.php?id=4111",
@@ -1101,8 +1101,6 @@
       "https://clubedoremo.com.br/ler-noticia.php?id=4176"
     ],
     "dol_remo": [
-      "https://dol.com.br/esporte/remo/965167/fim-de-papo-pela-serie-a-vasco-0-x-0-remo",
-      "https://dol.com.br/esporte/remo/965179/remo-empata-com-o-vasco-e-chega-a-10-jogos-sem-vitorias-na-serie-a",
       "https://dol.com.br/esporte/remo/965194/carpini-ve-remo-mais-competitivo-criamos-uma-identidade",
       "https://dol.com.br/esporte/remo/965218/sucesso-do-remo-deve-se-muito-a-nossa-senhora-de-nazare-diz-tonhao",
       "https://dol.com.br/esporte/remo/965243/remo-provoca-paysandu-apos-fracasso-do-rival-na-luta-pelo-acesso-a-serie-b",
@@ -1400,7 +1398,9 @@
       "https://dol.com.br/esporte/remo/971673/apresentado-no-remo-italo-evita-citar-paysandu-e-promete-gols-e-titulos",
       "https://dol.com.br/esporte/remo/971692/remo-prorroga-feirao-do-socio-torcedor-e-quer-chegar-a-33-mil-adesoes",
       "https://dol.com.br/esporte/remo/971744/oito-clubes-denunciam-o-remo-e-dirigente-rebate-fair-play-se-prova-com-documento",
-      "https://dol.com.br/esporte/remo/971746/com-a-forca-da-torcida-remo-arrecada-mais-que-oito-rivais-da-serie-b"
+      "https://dol.com.br/esporte/remo/971746/com-a-forca-da-torcida-remo-arrecada-mais-que-oito-rivais-da-serie-b",
+      "https://dol.com.br/esporte/remo/971747/remo-pede-reuniao-a-anresf-apos-denuncia-de-oito-clubes-da-serie-b",
+      "https://dol.com.br/esporte/remo/971754/apresentado-patrick-brey-revela-sempre-foi-um-desejo-jogar-no-remo"
     ],
     "rs_live_sports_youtube": [
       "yt:video:lwWWXsS3evo",
@@ -1920,7 +1920,6 @@
       "https://www.oliberal.com/esportes/remo/remo-pede-reuniao-com-a-ansref-para-esclarecer-acusacoes-sobre-gastos-no-mercado-1.1206885"
     ],
     "ge_remo": [
-      "https://ge.globo.com/ba/futebol/brasileirao-serie-a/noticia/2026/09/05/brasileirao-2026-veja-onde-assistir-ao-vivo-aos-jogos-da-26a-rodada.ghtml",
       "https://ge.globo.com/pa/futebol/brasileirao-serie-a/noticia/2026/09/06/remo-x-flamengo-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/09/06/com-idolos-e-nossa-senhora-remo-apresenta-tres-mosaicos-antes-de-jogo-com-flamengo.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/09/06/atuacoes-marcelo-rangel-se-destaca-em-derrota-do-remo-para-o-flamengo-de-suas-notas.ghtml",
@@ -2219,7 +2218,8 @@
       "https://ge.globo.com/pa/futebol/brasileirao-serie-b/noticia/2026/12/23/anresf-analisa-movimento-de-oito-clubes-da-serie-b-sobre-gastos-do-remo-vice-da-cbf-explica-fiscalizacao.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/23/empereur-sera-o-33-no-ano-de-aniversario-de-30-anos-do-fim-do-tabu-do-remo-relembre-donos-da-camisa.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/23/italo-veste-a-9-do-remo-e-manda-recado-sobre-gol-no-re-pa-vou-comemorar-muito.ghtml",
-      "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/23/alvo-antigo-brey-e-apresentado-e-declara-que-sempre-desejou-atuar-no-remo.ghtml"
+      "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/23/alvo-antigo-brey-e-apresentado-e-declara-que-sempre-desejou-atuar-no-remo.ghtml",
+      "https://ge.globo.com/pe/futebol/noticia/2026/12/23/resumo-da-central-vini-jr-sonha-com-o-flamengo-pezzolano-no-botafogo-e-palmeiras-fecha-com-joia-do-cruzeiro.ghtml"
     ]
   },
   "paysandu": {
@@ -3033,9 +3033,6 @@
       "8745"
     ],
     "dol_paysandu": [
-      "https://dol.com.br/esporte/paysandu/963304/tem-uma-vaga-aberta-diz-mazola-que-cobra-intensidade-do-paysandu",
-      "https://dol.com.br/esporte/paysandu/963325/chance-do-paysandu-subir-para-a-serie-b-cai-para-11",
-      "https://dol.com.br/esporte/paysandu/963331/paysandu-completa-um-mes-sem-vencer-e-ve-acesso-ficar-distante",
       "https://dol.com.br/esporte/paysandu/963375/diretor-do-paysandu-cobra-empenho-de-atletas-assumir-a-responsabilidade",
       "https://dol.com.br/esporte/paysandu/963381/mesmo-na-lanterna-paysandu-ainda-depende-so-de-si-para-garantir-acesso",
       "https://dol.com.br/esporte/paysandu/963397/mazola-revela-por-que-nico-nao-foi-titular-do-paysandu-contra-a-inter",
@@ -3332,7 +3329,10 @@
       "https://dol.com.br/esporte/paysandu/971508/autor-de-gol-na-final-contra-o-remo-kaua-hinkel-se-despede-do-paysandu",
       "https://dol.com.br/esporte/paysandu/971572/paysandu-aposta-em-forca-bruta-para-encarar-a-temporada-2027",
       "https://dol.com.br/esporte/paysandu/971614/paysandu-celebra-25-anos-do-bi-da-serie-b-em-busca-de-renascimento",
-      "https://dol.com.br/esporte/paysandu/971669/riquelmy-chega-ao-paysandu-motivado-e-mira-vaga-no-time-titular"
+      "https://dol.com.br/esporte/paysandu/971669/riquelmy-chega-ao-paysandu-motivado-e-mira-vaga-no-time-titular",
+      "https://dol.com.br/esporte/paysandu/971748/profissionais-do-paysandu-ganham-folga-de-natal-e-voltam-sabado",
+      "https://dol.com.br/esporte/paysandu/971751/alvo-do-vasco-giovani-abre-o-jogo-sobre-futuro-e-sonho-no-paysandu",
+      "https://dol.com.br/esporte/paysandu/971755/ct-do-paysandu-ganha-terceiro-campo-com-foco-nas-categorias-de-base"
     ],
     "oliberal_paysandu": [
       "https://www.oliberal.com/esportes/paysandu/lateral-que-conquistou-o-acesso-com-o-paysandu-anuncia-a-aposentadoria-1.1162264",
@@ -3906,7 +3906,8 @@
       "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/18/apresentado-no-paysandu-alysson-dutra-destaca-polivalencia-e-exalta-estrutura-maravilhado.ghtml",
       "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/20/riquelmy-pretende-dar-a-vida-pelo-paysandu-e-projeta-disputa-sadia-por-lugar-no-meio.ghtml",
       "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/20/de-saida-do-paysandu-hinkel-agradece-ao-clube-e-aos-paizoes-edilson-e-marcinho.ghtml",
-      "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/21/heroi-do-sub-20-giovani-celebra-titulo-e-vira-a-chave-no-profissional-do-paysandu-nao-vai-faltar-entrega.ghtml"
+      "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/21/heroi-do-sub-20-giovani-celebra-titulo-e-vira-a-chave-no-profissional-do-paysandu-nao-vai-faltar-entrega.ghtml",
+      "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/23/paysandu-avanca-na-estrutura-do-ct-e-inicia-plantio-de-campo-exclusivo-para-a-base.ghtml"
     ]
   },
   "crb": {
@@ -5591,7 +5592,9 @@
       "https://www.maisgoias.com.br/?p=1182095",
       "https://www.maisgoias.com.br/?p=1182132",
       "https://www.maisgoias.com.br/?p=1182357",
-      "https://www.maisgoias.com.br/?p=1182434"
+      "https://www.maisgoias.com.br/?p=1182434",
+      "https://www.maisgoias.com.br/?p=1182694",
+      "https://www.maisgoias.com.br/?p=1182700"
     ],
     "piriquito_news": [
       "https://www.piriquitonews.com/ler_noticia.php?id=27",
@@ -6006,8 +6009,6 @@
       "yt:video:BiMuOAGQ0aA"
     ],
     "mais_goias_vilanova": [
-      "https://www.maisgoias.com.br/?p=1115347",
-      "https://www.maisgoias.com.br/?p=1115444",
       "https://www.maisgoias.com.br/?p=1115673",
       "https://www.maisgoias.com.br/?p=1116034",
       "https://www.maisgoias.com.br/?p=1116046",
@@ -6305,7 +6306,9 @@
       "https://www.maisgoias.com.br/?p=1181512",
       "https://www.maisgoias.com.br/?p=1181543",
       "https://www.maisgoias.com.br/?p=1181993",
-      "https://www.maisgoias.com.br/?p=1182166"
+      "https://www.maisgoias.com.br/?p=1182166",
+      "https://www.maisgoias.com.br/?p=1182686",
+      "https://www.maisgoias.com.br/?p=1182724"
     ],
     "vilanova_site": [
       "https://www.vilanovafc.com.br/noticias/540-venda-de-ingressos-vila-nova-x-botafogo-sp-serie-b-2026",
