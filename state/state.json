@@ -742,7 +742,6 @@
       "yt:video:wRe-8F8_Kws"
     ],
     "remo100_rss": [
-      "https://www.remo100porcento.com/?p=119586",
       "https://www.remo100porcento.com/?p=119596",
       "https://www.remo100porcento.com/?p=119598",
       "https://www.remo100porcento.com/?p=119611",
@@ -1041,7 +1040,8 @@
       "https://www.remo100porcento.com/?p=120831",
       "https://www.remo100porcento.com/?p=120829",
       "https://www.remo100porcento.com/?p=120834",
-      "https://www.remo100porcento.com/?p=120887"
+      "https://www.remo100porcento.com/?p=120887",
+      "https://www.remo100porcento.com/?p=120890"
     ],
     "clubedoremo_site": [
       "https://clubedoremo.com.br/ler-noticia.php?id=4111",
@@ -1621,7 +1621,6 @@
       "yt:video:wdDq3bo6uFw"
     ],
     "oliberal_remo": [
-      "https://www.oliberal.com/esportes/remo/marcelo-rangel-garante-foco-no-remo-a-meses-do-fim-do-contrato-meu-empresario-e-quem-sabe-1.1173114",
       "https://www.oliberal.com/esportes/remo/clubes-da-serie-a-sinalizam-interesse-em-marcelinho-do-remo-1.1173120",
       "https://www.oliberal.com/esportes/remo/n-o-sei-o-que-desenrolou-para-o-afastamento-diz-lateral-do-remo-sobre-alef-manga-1.1173227",
       "https://www.oliberal.com/esportes/remo/bahia-vence-o-remo-e-afunda-o-le-o-azul-na-zona-de-rebaixamento-da-serie-a-1.1168785",
@@ -1920,7 +1919,8 @@
       "https://www.oliberal.com/esportes/remo/rebaixado-com-o-remo-yago-pikachu-fecha-parceria-com-clube-da-serie-d-1.1206836",
       "https://www.oliberal.com/esportes/remo/remo-pede-reuniao-com-a-ansref-para-esclarecer-acusacoes-sobre-gastos-no-mercado-1.1206885",
       "https://www.oliberal.com/esportes/remo/ex-paysandu-lateral-e-apresentado-pelo-remo-e-projeta-temporada-2027-1.1207060",
-      "https://www.oliberal.com/esportes/remo/gremio-encaminha-contratacao-por-emprestimo-de-jaja-atacante-do-remo-1.1207070"
+      "https://www.oliberal.com/esportes/remo/gremio-encaminha-contratacao-por-emprestimo-de-jaja-atacante-do-remo-1.1207070",
+      "https://www.oliberal.com/esportes/remo/atacante-alef-manga-fecha-com-adversario-do-remo-na-serie-b-2027-1.1207143"
     ],
     "ge_remo": [
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/09/06/remo-x-flamengo-eleito-melhor-do-jogo-rangel-faz-defesa-inacreditavel-em-finalizacao-de-pedro-video.ghtml",
@@ -4506,7 +4506,6 @@
       "https://tribunahoje.com/noticias/esportes/2026/12/24/201743-crb-fecha-temporada-de-2026-com-jogadores-em-evidencia-no-mercado"
     ],
     "gazeta_alagoas_crb": [
-      "https://www.gazetaweb.com/noticias/esportes/alagoano/fabio-matias-ve-crb-alinhado-a-sua-filosofia-e-o-time-que-mais-se-encaixa-na-minha-ideia-927426",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/mario-marroquim-comenta-criacao-de-livro-e-memorial-do-crb-resgate-do-clube-e-da-cidade-927625",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/marroquim-cita-proximos-passos-dentro-e-fora-de-campo-sob-sua-gestao-no-crb-927626",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-instala-fachada-de-maior-campeao-de-alagoas-na-entrada-do-ct-apos-reconhecimento-da-cbf-927762",
@@ -4805,7 +4804,8 @@
       "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-oficializa-saida-de-fabio-matias-apos-pagamento-de-multa-966614",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-oficializa-contratacao-do-volante-breno-ex-figueirense-966619",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-anuncia-a-contratacao-do-lateral-esquerdo-riquelme-966625",
-      "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-anuncia-contratacao-do-atacante-caio-matheus-destaque-na-base-do-sao-paulo-966634"
+      "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-anuncia-contratacao-do-atacante-caio-matheus-destaque-na-base-do-sao-paulo-966634",
+      "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-oficializa-a-contratacao-do-tecnico-luizinho-lopes-967353"
     ],
     "frances_news_crb": [
       "https://francesnews.com.br/post/2026/08/26/34314-crb-instala-fachada-de-maior-campeao-de-alagoas-apos-reconhecimento-da-cbf",
@@ -4916,10 +4916,10 @@
       "https://francesnews.com.br/post/2026/12/18/50168-crb-apresenta-leo-maia-e-rai-lopes-como-reforcos-para-a-proxima-temporada",
       "https://francesnews.com.br/post/2026/12/19/50205-sport-acerta-com-fabio-matias-e-deve-pagar-multa-ao-crb-diz-ge",
       "https://francesnews.com.br/post/2026/12/21/50443-crb-oficializa-contratacao-de-volante-de-26-anos-com-passagem-pelo-botafogo",
-      "https://francesnews.com.br/post/2026/12/23/50647-emendas-destinam-r-26-milhoes-ao-crb-e-instituto-da-faf"
+      "https://francesnews.com.br/post/2026/12/23/50647-emendas-destinam-r-26-milhoes-ao-crb-e-instituto-da-faf",
+      "https://francesnews.com.br/post/2026/12/24/50836-crb-anuncia-luizinho-lopes-como-tecnico-apos-saida-de-fabio-matias-para-o-sport"
     ],
     "ge_crb": [
-      "https://ge.globo.com/al/futebol/brasileirao-serie-b/noticia/2026/09/03/crb-coloca-seis-nomes-na-selecao-da-25a-rodada-da-serie-b.ghtml",
       "https://ge.globo.com/al/futebol/brasileirao-serie-b/noticia/2026/09/04/crb-x-america-mg-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
       "https://ge.globo.com/al/futebol/times/asa/noticia/2026/09/04/itamar-schulle-renova-com-o-asa-para-2027.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/09/04/crb-atualiza-parcial-de-venda-de-ingressos-para-o-jogo-contra-o-america-mg.ghtml",
@@ -5218,7 +5218,8 @@
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/22/crb-fecha-com-novo-tecnico-mas-so-deve-anunciar-nos-proximos-dias.ghtml",
       "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/cria-do-vasco-riquelme-mira-retomada-na-carreira-no-crb-para-voltar-a-jogar-depois-de-dois-anos.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/23/tecnico-fabio-matias-justifica-troca-do-crb-pelo-sport-camisa-muito-pesada.ghtml",
-      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/24/em-reformulacao-crb-perde-mais-da-metade-dos-titulares-da-serie-b.ghtml"
+      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/24/em-reformulacao-crb-perde-mais-da-metade-dos-titulares-da-serie-b.ghtml",
+      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/24/na-vespera-de-natal-crb-anuncia-a-contratacao-do-tecnico-luizinho-lopes.ghtml"
     ]
   },
   "goias": {
