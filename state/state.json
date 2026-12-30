@@ -445,7 +445,8 @@
       "yt:video:f4xQ4Lw6cL0",
       "yt:video:oyFBrJm8P_4",
       "yt:video:q7WgxcZO42U",
-      "yt:video:MAP-Mq6HIIc"
+      "yt:video:MAP-Mq6HIIc",
+      "yt:video:y4Ce8C2whXo"
     ],
     "chaves_remista_youtube": [
       "yt:video:JkrkLpUxKpI",
@@ -750,8 +751,6 @@
       "yt:video:W85QFDY8lME"
     ],
     "remo100_rss": [
-      "https://www.remo100porcento.com/?p=119677",
-      "https://www.remo100porcento.com/?p=119680",
       "https://www.remo100porcento.com/?p=119659",
       "https://www.remo100porcento.com/?p=119688",
       "https://www.remo100porcento.com/?p=119694",
@@ -1049,7 +1048,9 @@
       "https://www.remo100porcento.com/?p=120948",
       "https://www.remo100porcento.com/?p=120959",
       "https://www.remo100porcento.com/?p=120951",
-      "https://www.remo100porcento.com/?p=120954"
+      "https://www.remo100porcento.com/?p=120954",
+      "https://www.remo100porcento.com/?p=120962",
+      "https://www.remo100porcento.com/?p=120969"
     ],
     "clubedoremo_site": [
       "https://clubedoremo.com.br/ler-noticia.php?id=4111",
@@ -1634,7 +1635,6 @@
       "yt:video:OnHvLBOhBfA"
     ],
     "oliberal_remo": [
-      "https://www.oliberal.com/esportes/remo/elenco-do-remo-vem-respondendo-bem-aos-treinos-na-data-fifa-avalia-caio-gilli-1.1174389",
       "https://www.oliberal.com/esportes/remo/remo-matheus-felipe-sofre-grave-les-o-e-pode-n-o-jogar-mais-em-2026-1.1174458",
       "https://www.oliberal.com/esportes/remo/stjd-pune-volante-e-remo-ganha-desfalque-contra-gremio-e-vasco-no-brasileir-o-1.1174645",
       "https://www.oliberal.com/esportes/remo/remo-precisa-repetir-arrancada-de-2025-para-escapar-da-queda-na-serie-a-1.1174653",
@@ -1933,11 +1933,10 @@
       "https://www.oliberal.com/esportes/remo/remo-e-botafogo-costuram-acordo-para-venda-de-kadu-por-valor-milionario-1.1208191",
       "https://www.oliberal.com/esportes/remo/rebaixado-com-o-remo-meia-acerta-com-clube-da-serie-a-do-brasileiro-saiba-mais-1.1208202",
       "https://www.oliberal.com/esportes/remo/orgaos-de-seguranca-marcam-reuniao-para-definir-logistica-de-jogo-do-remo-e-show-da-anitta-1.1208227",
-      "https://www.oliberal.com/esportes/remo/remo-retorna-de-castanhal-e-deve-concluir-pre-temporada-em-belem-1.1208266"
+      "https://www.oliberal.com/esportes/remo/remo-retorna-de-castanhal-e-deve-concluir-pre-temporada-em-belem-1.1208266",
+      "https://www.oliberal.com/esportes/remo/remo-oficializa-retorno-do-meia-atacante-marcinho-1.1208649"
     ],
     "ge_remo": [
-      "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/09/08/serie-a-remo-fica-com-quase-80percent-de-risco-de-queda-apos-derrota-para-o-flamengo.ghtml",
-      "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/09/08/convocado-por-camaroes-tchamba-compara-brasileirao-a-ligas-europeias-e-cita-sonho-de-africanos.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/09/09/sem-vencer-ha-quase-quatro-meses-fora-de-casa-remo-reencontra-principal-vitima-no-ano.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/09/09/marcelo-rangel-explica-defesa-historica-em-chute-de-pedro-em-remo-x-flamengo.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/09/10/time-da-serie-a-que-mais-contratou-remo-esta-ha-quase-um-mes-sem-novos-reforcos.ghtml",
@@ -2235,7 +2234,9 @@
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/29/vitor-bueno-se-despede-do-remo-para-disputar-serie-a.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/29/remo-adapta-calendario-de-jogos-para-dividir-mangueirao-com-shows.ghtml",
       "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/29/mayk-assume-responsabilidade-por-queda-do-remo-mas-projeta-virada-de-chave-em-2027.ghtml",
-      "https://ge.globo.com/pa/futebol/noticia/2026/12/30/clubes-paraenses-lamentam-morte-de-goleiro-do-santos.ghtml"
+      "https://ge.globo.com/pa/futebol/noticia/2026/12/30/clubes-paraenses-lamentam-morte-de-goleiro-do-santos.ghtml",
+      "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/30/eduardo-baptista-avalia-pre-temporada-em-castanhal-e-projeta-amistoso-do-remo-no-baenao.ghtml",
+      "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/30/remo-anuncia-contratacao-do-meia-atacante-marcinho-ex-chapecoense.ghtml"
     ]
   },
   "paysandu": {
@@ -2503,7 +2504,9 @@
       "yt:video:LwwKlB9jJ7A",
       "yt:video:vt1CVJzd3ek",
       "yt:video:YKD-5hyTaME",
-      "yt:video:AW7GibT0u2E"
+      "yt:video:AW7GibT0u2E",
+      "yt:video:bErYTZr5bKg",
+      "yt:video:lQV_yKODYs8"
     ],
     "meu_paysandu_youtube": [
       "yt:video:XK0L6svQBYg",
@@ -2794,7 +2797,8 @@
       "yt:video:dMo0lSheUns",
       "yt:video:I12r3C5VIh8",
       "yt:video:sl_ZNG_fHB4",
-      "yt:video:Pb2qSVForv8"
+      "yt:video:Pb2qSVForv8",
+      "yt:video:1ZiBb26yQMI"
     ],
     "tomazao_tv_youtube": [
       "yt:video:y90CcUcJ5HQ",
@@ -3070,7 +3074,8 @@
       "8741",
       "8743",
       "8744",
-      "8745"
+      "8745",
+      "8748"
     ],
     "dol_paysandu": [
       "https://dol.com.br/esporte/paysandu/963639/paysandu-tera-de-superar-retrospecto-fora-de-casa-pelo-acesso",
@@ -3955,7 +3960,10 @@
       "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/29/por-reforma-na-curuzu-fpf-marca-jogos-do-paysandu-na-1a-fase-do-paraazao-no-mangueirao.ghtml",
       "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/29/nogueira-celebra-volta-ao-paysandu-e-deixa-disputa-no-gol-nas-maos-de-ignacio-quem-decide-e-ele.ghtml",
       "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/29/com-copinha-e-venda-historica-diretor-da-base-do-paysandu-celebra-2026-extraordinario.ghtml",
-      "https://ge.globo.com/pa/futebol/noticia/2026/12/30/clubes-paraenses-lamentam-morte-de-goleiro-do-santos.ghtml"
+      "https://ge.globo.com/pa/futebol/noticia/2026/12/30/clubes-paraenses-lamentam-morte-de-goleiro-do-santos.ghtml",
+      "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/30/paysandu-abre-venda-de-ingressos-para-estreia-em-2027-com-entradas-a-partir-de-r-10.ghtml",
+      "https://ge.globo.com/pa/futebol/copa-sp-de-futebol-junior/noticia/2026/12/30/forte-calor-em-sp-altera-horarios-de-jogos-de-paysandu-e-tailandia-na-copinha-2027.ghtml",
+      "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/30/em-seu-segundo-ano-no-profissional-brian-diz-que-pretende-se-firmar-como-titular-no-paysandu.ghtml"
     ]
   },
   "crb": {
@@ -4095,7 +4103,8 @@
       "yt:video:ZFIrIeXM8fM",
       "yt:video:DHoxpDnhEuw",
       "yt:video:oUZeqMrbMno",
-      "yt:video:5YKb9B-JMAg"
+      "yt:video:5YKb9B-JMAg",
+      "yt:video:hN4pHd_DgYU"
     ],
     "crb_site": [
       "https://www.crboficial.com.br/futebol/crb-vence-nautico-por-2x1-pela-18-rodada-da-serie-b",
@@ -4187,7 +4196,8 @@
       "https://www.crboficial.com.br/futebol/crb-realiza-reforma-no-campo-2-do-ct-ninho-do-galo",
       "https://www.crboficial.com.br/futebol/crb-apresenta-os-laterais-leo-maia-e-rai-lopes-no-ct-ninho-do-galo",
       "https://www.crboficial.com.br/futebol/crb-entrega-presentes-de-natal-a-alunos-da-rede-municipal-de-maceio",
-      "https://www.crboficial.com.br/futebol/crb-apresenta-luizinho-lopes-como-novo-treinador-para-a-temporada-2027"
+      "https://www.crboficial.com.br/futebol/crb-apresenta-luizinho-lopes-como-novo-treinador-para-a-temporada-2027",
+      "https://www.crboficial.com.br/futebol/crb-encerra-primeira-etapa-da-pre-temporada-com-vitoria-por-4x0-em-jogo-treino"
     ],
     "alagoas_alerta_crb": [
       "https://www.alagoasalerta.com.br/noticia/lyncon-ganha-espaco-no-crb-com-fabio-matias-e-destaca-confianca-do-treinador",
@@ -4561,7 +4571,6 @@
       "https://tribunahoje.com/noticias/esportes/2026/12/29/202014-crb-anuncia-contratacao-do-lateral-direito-bruno-tubarao"
     ],
     "gazeta_alagoas_crb": [
-      "https://www.gazetaweb.com/noticias/esportes/alagoano/bressan-deixa-o-crb-em-vantagem-contra-o-avai-1-a-0-siga-ao-vivo-na-gazeta-928613",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/intervalo-em-sc-e-o-crb-segue-em-vantagem-contra-o-avai-1-a-0-siga-ao-vivo-na-gazeta-928613",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/comeca-o-segundo-tempo-na-ressacada-crb-vence-o-avai-por-1-a-0-siga-ao-vivo-na-gazeta-928613",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-sustenta-vantagem-do-avai-e-continua-a-vencer-por-1-a-0-siga-ao-vivo-na-gazeta-928613",
@@ -4860,7 +4869,8 @@
       "https://www.gazetaweb.com/noticias/esportes/alagoano/botafogo-intensifica-interesse-em-crystopher-destaque-do-crb-na-serie-b-967892",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/internacional-acerta-contratacao-de-dada-belmonte-adversario-direto-do-crb-na-serie-b-967902",
       "https://www.gazetaweb.com/noticias/esportes/alagoano/crb-anuncia-bruno-tubarao-lateral-com-tres-acessos-a-serie-a-968098",
-      "https://www.gazetaweb.com/noticias/esportes/alagoano/geovane-encerra-passagem-pelo-crb-e-se-prepara-para-retornar-ao-epitsentr-da-ucrania-968346"
+      "https://www.gazetaweb.com/noticias/esportes/alagoano/geovane-encerra-passagem-pelo-crb-e-se-prepara-para-retornar-ao-epitsentr-da-ucrania-968346",
+      "https://www.gazetaweb.com/noticias/esportes/alagoano/breno-diz-estar-pronto-fisicamente-e-projeta-estreia-do-crb-no-campeonato-alagoano-968347"
     ],
     "frances_news_crb": [
       "https://francesnews.com.br/post/2026/08/26/34314-crb-instala-fachada-de-maior-campeao-de-alagoas-apos-reconhecimento-da-cbf",
@@ -4979,9 +4989,6 @@
       "https://francesnews.com.br/post/2026/12/29/51295-crb-confirma-contratacao-de-bruno-tubarao-para-reforcar-o-lado-direito-do-time"
     ],
     "ge_crb": [
-      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/09/07/jogo-com-o-lanterna-e-confrontos-diretos-veja-os-caminhos-do-crb-em-setembro-na-serie-b.ghtml",
-      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/09/07/com-desfalque-e-retorno-crb-embarca-para-confronto-direto-com-o-oprario-pr.ghtml",
-      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/09/07/crb-se-mantem-no-g-6-na-26a-rodada-e-aumenta-chances-de-acesso-veja-as-projecoes.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/09/08/balanco-da-janela-do-crb-manutecao-dos-titulares-e-quatro-contratacoes.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/09/08/escalacao-do-crb-fabio-matias-tem-retornos-e-deve-usar-forca-maxima-contra-o-operario-pr.ghtml",
       "https://ge.globo.com/pr/futebol/brasileirao-serie-b/noticia/2026/09/09/operario-pr-x-crb-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
@@ -5278,7 +5285,10 @@
       "https://ge.globo.com/al/futebol/noticia/2026/12/29/crb-anuncia-lateral-direito-que-estava-em-clube-da-serie-a-do-brasileirao.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/29/geovane-se-despede-do-crb-e-retorna-ao-futebol-ucraniano.ghtml",
       "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/29/crb-divulga-a-lista-de-23-jogadores-para-a-disputa-da-copa-sao-paulo.ghtml",
-      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/30/crb-contrata-quase-um-time-para-2027-confira-a-lista-de-reforcos.ghtml"
+      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/30/crb-contrata-quase-um-time-para-2027-confira-a-lista-de-reforcos.ghtml",
+      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/30/com-quatro-gols-de-joao-neto-crb-vence-jogo-treino-no-ninho-do-galo.ghtml",
+      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/30/panamenho-carlos-hernadez-e-apresentado-pelo-crb.ghtml",
+      "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/30/breno-diz-estar-bem-fisicamente-e-avisa-que-coletivo-no-crb-e-mais-importante-do-que-o-lado-individual.ghtml"
     ]
   },
   "goias": {
